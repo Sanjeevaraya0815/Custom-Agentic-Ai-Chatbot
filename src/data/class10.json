@@ -1,0 +1,91 @@
+{
+  "class": 10,
+  "subjects": {
+    "Mathematics": {
+      "chapters": [
+        "Real Numbers",
+        "Sets",
+        "Polynomials",
+        "Linear Equations",
+        "Quadratic Equations",
+        "Progressions",
+        "Coordinate Geometry",
+        "Similar Triangles",
+        "Tangents and Secants",
+        "Mensuration",
+        "Trigonometry",
+        "Applications of Trigonometry",
+        "Probability",
+        "Statistics"
+      ]
+    },
+    "Science": {
+      "chapters": [
+        "Nutrition",
+        "Respiration",
+        "Transportation",
+        "Excretion",
+        "Coordination",
+        "Reproduction",
+        "Heredity",
+        "Chemical Equations",
+        "Acids, Bases and Salts",
+        "Structure of Atom",
+        "Chemical Bonding",
+        "Electric Current",
+        "Electromagnetism",
+        "Metallurgy",
+        "Carbon and its Compounds"
+      ]
+    },
+    "Social Studies": {
+      "chapters": [
+        "India: Relief Features",
+        "Ideas of Development",
+        "Production and Employment",
+        "Climate of India",
+        "Indian Rivers and Water Resources",
+        "The Population",
+        "Settlement and Migration",
+        "Globalisation",
+        "Food Security",
+        "Sustainable Development",
+        "World Between Wars",
+        "National Movement in India",
+        "Making of Constitution",
+        "Election System",
+        "Movement for Telangana State"
+      ]
+    },
+    "English": {
+      "chapters": [
+        "Personality Development",
+        "Wit and Humour",
+        "Human Relations",
+        "Films and Theatre",
+        "Social Issues",
+        "National Diversity"
+      ]
+    },
+    "Telugu": {
+      "chapters": [
+        "Dhanyudu",
+        "Bhakti Samiti",
+        "Mathrudevobhava",
+        "Telangana Vaibhavam",
+        "Shataka Madhurima",
+        "Veera Telangana"
+      ]
+    },
+    "Hindi": {
+      "chapters": [
+        "Baraste Badal",
+        "Eedgah",
+        "Hamara Pyaara Bharat Varsh",
+        "Kan Kan Ka Adhikari",
+        "Lokgeet",
+        "Antarrashtriya Star Par Hindi"
+      ]
+    }
+  }
+}

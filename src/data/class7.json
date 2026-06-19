@@ -1,0 +1,81 @@
+{
+  "class": 7,
+  "subjects": {
+    "Mathematics": {
+      "chapters": [
+        "Integers",
+        "Fractions and Decimals",
+        "Data Handling",
+        "Simple Equations",
+        "Lines and Angles",
+        "The Triangle and its Properties",
+        "Congruence of Triangles",
+        "Comparing Quantities",
+        "Rational Numbers",
+        "Practical Geometry",
+        "Perimeter and Area",
+        "Algebraic Expressions",
+        "Exponents and Powers",
+        "Symmetry",
+        "Visualising Solid Shapes"
+      ]
+    },
+    "Science": {
+      "chapters": [
+        "Food Components",
+        "Acids and Bases",
+        "Animal Fibre",
+        "Motion and Time",
+        "Heat",
+        "Weather and Climate",
+        "Winds, Storms and Cyclones",
+        "Soil",
+        "Respiration in Organisms",
+        "Transportation in Animals and Plants",
+        "Reproduction in Plants",
+        "Water: A Precious Resource",
+        "Forests: Our Lifeline",
+        "Wastewater Story"
+      ]
+    },
+    "Social Studies": {
+      "chapters": [
+        "Maps: Scales and Symbols",
+        "Rain and Rivers",
+        "Tanks and Ground Water",
+        "Europe",
+        "Africa",
+        "Handicrafts and Handlooms",
+        "Industrial Revolution",
+        "Caste System and Social Inequality",
+        "Devotional Paths to the Divine"
+      ]
+    },
+    "English": {
+      "chapters": [
+        "Adventure",
+        "Social Issues",
+        "Humour",
+        "Nature",
+        "Patriotism",
+        "Science fiction"
+      ]
+    },
+    "Telugu": {
+      "chapters": [
+        "Aasha",
+        "Sadhuvarthanam",
+        "Naitika Viluvalu",
+        "Mathrudeshambu"
+      ]
+    },
+    "Hindi": {
+      "chapters": [
+        "Man Karta Hai",
+        "Sacha Dost",
+        "Hamara Pyara Ghar",
+        "Apna Pyara Bharat"
+      ]
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "class": 6,
+  "subjects": {
+    "Mathematics": {
+      "chapters": [
+        "Knowing Our Numbers",
+        "Whole Numbers",
+        "Playing with Numbers",
+        "Basic Geometrical Ideas",
+        "Understanding Elementary Shapes",
+        "Integers",
+        "Fractions",
+        "Decimals",
+        "Data Handling",
+        "Mensuration",
+        "Algebra",
+        "Ratio and Proportion",
+        "Symmetry",
+        "Practical Geometry"
+      ]
+    },
+    "Science": {
+      "chapters": [
+        "Our Food",
+        "Playing with Magnets",
+        "Rain: Where does it come from?",
+        "What do Animals eat?",
+        "Materials and Things",
+        "Habitat",
+        "Separation of Substances",
+        "Fibre to Fabric",
+        "Plants: Parts and Functions",
+        "Changes Around Us",
+        "Water in our Life",
+        "Simple Electric Circuits",
+        "Learning how to Measure",
+        "Movements in Body",
+        "Light, Shadows and Images"
+      ]
+    },
+    "Social Studies": {
+      "chapters": [
+        "Reading Maps",
+        "Globe: A Model of Earth",
+        "Landforms",
+        "Penamakuru: A Delta Village",
+        "Dokur: A Village on Plateau",
+        "Early Life of Humans",
+        "Agriculture and Gathering",
+        "Emergence of Kingdoms",
+        "First Empires",
+        "Democratic Government"
+      ]
+    },
+    "English": {
+      "chapters": [
+        "Animals",
+        "Family",
+        "Adventure",
+        "Nature",
+        "Sports and Games",
+        "Art and Culture"
+      ]
+    },
+    "Telugu": {
+      "chapters": [
+        "Amma Vodi",
+        "Trupthi",
+        "Shataka Alankaralu",
+        "Kala Viluvalu"
+      ]
+    },
+    "Hindi": {
+      "chapters": [
+        "Barso Re",
+        "Ekta Ka Bal",
+        "Holi",
+        "Mera Pyara Desh"
+      ]
+    }
+  }
+}

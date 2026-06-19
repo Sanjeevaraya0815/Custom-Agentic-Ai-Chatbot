@@ -1,0 +1,61 @@
+{
+  "class": 4,
+  "subjects": {
+    "Mathematics": {
+      "chapters": [
+        "Numbers up to One Thousand",
+        "Basic Operations",
+        "Patterns",
+        "Shapes and Geometry",
+        "Symmetry",
+        "Time and Money",
+        "Measurement of Length, Weight, Volume"
+      ]
+    },
+    "Science": {
+      "chapters": [
+        "Living and Non-Living Things",
+        "Plants and Animals",
+        "Food We Eat",
+        "Cleanliness and Health",
+        "Weather and Seasons",
+        "Safety First"
+      ]
+    },
+    "Social Studies": {
+      "chapters": [
+        "Home and Family",
+        "Neighborhood Places",
+        "Occupations and Work",
+        "Local Environment",
+        "Festivals and Celebrations",
+        "Modes of Transport"
+      ]
+    },
+    "English": {
+      "chapters": [
+        "Play Time",
+        "Animal World",
+        "Magic Words",
+        "Healthy Habits",
+        "Our Village"
+      ]
+    },
+    "Telugu": {
+      "chapters": [
+        "Vemana Shatakam",
+        "Bala Kathalu",
+        "Palle Andhalu",
+        "Matla Sahityam"
+      ]
+    },
+    "Hindi": {
+      "chapters": [
+        "Chanda Mama",
+        "Ghar Aur School",
+        "Rango Ka Tyohar",
+        "Suno Aur Seekho"
+      ]
+    }
+  }
+}

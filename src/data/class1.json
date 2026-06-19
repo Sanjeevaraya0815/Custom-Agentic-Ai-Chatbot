@@ -1,0 +1,57 @@
+{
+  "class": 1,
+  "subjects": {
+    "Mathematics": {
+      "chapters": [
+        "Numbers 1 to 20",
+        "Counting Objects",
+        "Big & Small",
+        "More & Less",
+        "Shapes",
+        "Simple Additions"
+      ]
+    },
+    "Science": {
+      "chapters": [
+        "Knowing My Body",
+        "Healthy Eating",
+        "Animals We See",
+        "Plants Around Us",
+        "Water Play",
+        "Cleanliness"
+      ]
+    },
+    "Social Studies": {
+      "chapters": [
+        "Introducing Me",
+        "My Family Members",
+        "My Toys",
+        "School Fun",
+        "Festivals We Celebrate"
+      ]
+    },
+    "English": {
+      "chapters": [
+        "A to Z Phonics",
+        "Naming Things",
+        "Rhymes and Songs",
+        "Simple Words",
+        "Story Telling"
+      ]
+    },
+    "Telugu": {
+      "chapters": [
+        "Varnamala Aksharalu",
+        "Vemana Sukthulu",
+        "Aata Paatalu"
+      ]
+    },
+    "Hindi": {
+      "chapters": [
+        "Swar Aur Vyanjan",
+        "Chhoti Kavitayein",
+        "Aao Khele"
+      ]
+    }
+  }
+}

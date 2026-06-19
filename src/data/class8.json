@@ -1,0 +1,86 @@
+{
+  "class": 8,
+  "subjects": {
+    "Mathematics": {
+      "chapters": [
+        "Rational Numbers",
+        "Linear Equations in One Variable",
+        "Quadrilaterals",
+        "Practical Geometry",
+        "Data Handling",
+        "Squares and Square Roots",
+        "Cubes and Cube Roots",
+        "Comparing Quantities",
+        "Algebraic Expressions",
+        "Visualising Solid Shapes",
+        "Mensuration",
+        "Exponents and Powers",
+        "Direct and Inverse Proportions",
+        "Factorisation",
+        "Graphs",
+        "Playing with Numbers"
+      ]
+    },
+    "Science": {
+      "chapters": [
+        "Force",
+        "Friction",
+        "Synthetic Fibres and Plastics",
+        "Metals and Non-Metals",
+        "Coal and Petroleum",
+        "Combustion and Flame",
+        "Conservation of Plants and Animals",
+        "Cell Structure and Functions",
+        "Reproduction in Animals",
+        "Reaching the Age of Adolescence",
+        "Force and Pressure",
+        "Sound",
+        "Chemical Effects of Electric Current",
+        "Some Natural Phenomena",
+        "Light",
+        "Stars and The Solar System",
+        "Pollution of Air and Water"
+      ]
+    },
+    "Social Studies": {
+      "chapters": [
+        "Reading Maps",
+        "Energy from the Sun",
+        "Earth Movements and Seasons",
+        "Forests",
+        "Minerals and Mining",
+        "Money and Banking",
+        "Impact of Technology on Livelihoods",
+        "Public Health and Government",
+        "National Movement: Early Phase",
+        "Freedom Movement: Last Phase"
+      ]
+    },
+    "English": {
+      "chapters": [
+        "Family",
+        "Social Issues",
+        "Art and Culture",
+        "Science and Technology",
+        "Humanity",
+        "Travel and Tourism"
+      ]
+    },
+    "Telugu": {
+      "chapters": [
+        "Thyaganishtha",
+        "Samudraprayanam",
+        "Bandavyalu",
+        "Shataka Sourabham"
+      ]
+    },
+    "Hindi": {
+      "chapters": [
+        "Subhagi",
+        "Sasta Bhalu",
+        "Pyara Gaon",
+        "Anokha Upahar"
+      ]
+    }
+  }
+}

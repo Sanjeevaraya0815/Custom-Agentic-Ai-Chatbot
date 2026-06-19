@@ -1,0 +1,64 @@
+{
+  "class": 5,
+  "subjects": {
+    "Mathematics": {
+      "chapters": [
+        "Numbers up to Ten Thousands",
+        "Addition and Subtraction",
+        "Multiplication and Division",
+        "Fractions",
+        "Decimals",
+        "Shapes and Spatial Understanding",
+        "Measurement",
+        "Data Handling"
+      ]
+    },
+    "Science": {
+      "chapters": [
+        "Our Body Parts",
+        "Animals Around Us",
+        "Plants Around Us",
+        "Water: The Life Giver",
+        "Air We Breathe",
+        "Shelter and Family",
+        "Food and Health",
+        "Safety and First Aid"
+      ]
+    },
+    "Social Studies": {
+      "chapters": [
+        "My Family and Community",
+        "Our Neighborhood",
+        "Telangana State: Profile",
+        "Mapping My School",
+        "Our Festivals",
+        "Transport and Travel"
+      ]
+    },
+    "English": {
+      "chapters": [
+        "My Family",
+        "School Days",
+        "Nature and Us",
+        "Animals and Friends",
+        "Good Manners"
+      ]
+    },
+    "Telugu": {
+      "chapters": [
+        "Bala Geethalu",
+        "Amma Mata",
+        "Neethi Kathalu",
+        "Pandugalu"
+      ]
+    },
+    "Hindi": {
+      "chapters": [
+        "Nanhe Munne Bachhe",
+        "Mera Parivar",
+        "Mere Pyare Janwar",
+        "Ped aur Paudhe"
+      ]
+    }
+  }
+}

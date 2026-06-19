@@ -1,0 +1,59 @@
+{
+  "class": 2,
+  "subjects": {
+    "Mathematics": {
+      "chapters": [
+        "Numbers up to 50",
+        "Addition & Subtraction (1-digit)",
+        "Shapes & Sizes",
+        "Patterns",
+        "Measurement Concepts",
+        "Time Concept"
+      ]
+    },
+    "Science": {
+      "chapters": [
+        "My Body",
+        "Sense Organs",
+        "Good Habits",
+        "Animals and Plants",
+        "Food and Water",
+        "Safety Habits"
+      ]
+    },
+    "Social Studies": {
+      "chapters": [
+        "Myself",
+        "My Family",
+        "My Home",
+        "My School",
+        "Our Helpers",
+        "Festivals"
+      ]
+    },
+    "English": {
+      "chapters": [
+        "Word Play",
+        "Action Words",
+        "Naming Words",
+        "Conversations",
+        "Greetings"
+      ]
+    },
+    "Telugu": {
+      "chapters": [
+        "Varnamala Padhalu",
+        "Bala Geyalu",
+        "Chinna Vakyaalu"
+      ]
+    },
+    "Hindi": {
+      "chapters": [
+        "Varnamala",
+        "Chhote Shabd",
+        "Bal Geet",
+        "Hawa Aur Pani"
+      ]
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "class": 3,
+  "subjects": {
+    "Mathematics": {
+      "chapters": [
+        "Numbers up to 100",
+        "Addition & Subtraction (2-digit)",
+        "Introduction to Multiplication",
+        "Shapes and Patterns",
+        "Measurement",
+        "Money",
+        "Time"
+      ]
+    },
+    "Science": {
+      "chapters": [
+        "All About Me",
+        "Plants My Friends",
+        "Animals My Friends",
+        "Water Around Us",
+        "Air is Everywhere",
+        "Sun, Moon and Stars"
+      ]
+    },
+    "Social Studies": {
+      "chapters": [
+        "My Home",
+        "My School",
+        "Living Together",
+        "People Who Help Us",
+        "Modes of Travel",
+        "Days of the Week and Months"
+      ]
+    },
+    "English": {
+      "chapters": [
+        "Fun with Alphabets",
+        "Simple Sentences",
+        "Action Words",
+        "My Pet",
+        "Colors and Shapes"
+      ]
+    },
+    "Telugu": {
+      "chapters": [
+        "Telugu Aksharalu",
+        "Guninthalu",
+        "Chinna Patalu",
+        "Bala Kathalu"
+      ]
+    },
+    "Hindi": {
+      "chapters": [
+        "Varnamala",
+        "Do Akshar Ke Shabd",
+        "Mera Naam",
+        "Phool Aur Phal"
+      ]
+    }
+  }
+}

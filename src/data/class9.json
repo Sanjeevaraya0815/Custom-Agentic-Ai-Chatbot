@@ -1,0 +1,83 @@
+{
+  "class": 9,
+  "subjects": {
+    "Mathematics": {
+      "chapters": [
+        "Real Numbers",
+        "Polynomials",
+        "Linear Equations",
+        "Lines and Angles",
+        "Triangles",
+        "Quadrilaterals",
+        "Areas",
+        "Circles",
+        "Constructions",
+        "Heron's Formula",
+        "Surface Areas and Volumes",
+        "Statistics",
+        "Probability"
+      ]
+    },
+    "Science": {
+      "chapters": [
+        "Matter Around Us",
+        "Motion",
+        "Laws of Motion",
+        "Refraction of Light",
+        "Gravitation",
+        "Work and Energy",
+        "Sound",
+        "Is Matter Pure?",
+        "Atoms and Molecules",
+        "What is inside Atom?",
+        "Cell - Its Structure",
+        "Tissues",
+        "Biodiversity",
+        "Adapting to Habitats",
+        "Soil Pollution"
+      ]
+    },
+    "Social Studies": {
+      "chapters": [
+        "Our Earth",
+        "Natural Realms of Earth",
+        "Hydrosphere",
+        "Atmosphere",
+        "Biosphere",
+        "Agriculture in India",
+        "Industries in India",
+        "Service Sector",
+        "Democratic Government",
+        "Human Rights",
+        "Women Protection Laws"
+      ]
+    },
+    "English": {
+      "chapters": [
+        "Humour",
+        "Biography",
+        "Nation and Diversity",
+        "Drama",
+        "Environment",
+        "Science and Technology"
+      ]
+    },
+    "Telugu": {
+      "chapters": [
+        "Dharma Bodha",
+        "Chinnanati Snehithulu",
+        "Shataka Sudha",
+        "Valasa Pakshi",
+        "Sphoorthi pradhulu"
+      ]
+    },
+    "Hindi": {
+      "chapters": [
+        "Jis Desh Mein Ganga Behti Hai",
+        "Gane Wali Chidiya",
+        "Badla Apni Soch",
+        "Tare Zameen Par"
+      ]
+    }
+  }
+}
