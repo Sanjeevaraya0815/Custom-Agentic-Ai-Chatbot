@@ -77,15 +77,24 @@ export default function MaterialAnalyzer({
       });
 
       if (!response.ok) {
+        if (response.status === 429) {
+          const errData = await response.json();
+          throw new Error(errData.message || "QUOTA_EXCEEDED");
+        }
         throw new Error("Failed to analyze study material");
       }
 
       const data = await response.json();
       setResult(data);
       onNotesAnalyzed();
-    } catch (err) {
+    } catch (err: any) {
       console.error(err);
-      alert("Oh no! I couldn't analyze the notes. Please check that GEMINI_API_KEY is configured correctly and try again.");
+      const isQuota = err.message === "QUOTA_EXCEEDED" || err.message.includes("quota") || err.message.includes("QUOTA_EXCEEDED");
+      if (isQuota) {
+        alert("⚠️ Daily Free Tier Quota Exceeded!\n\nYou have exceeded your daily Gemini API free tier limit (20 requests per day for gemini-2.5-flash). Please wait for the limit to reset, or update the GEMINI_API_KEY in your .env.local file.");
+      } else {
+        alert("Oh no! I couldn't analyze the notes. Please check that GEMINI_API_KEY is configured correctly and try again.");
+      }
     } finally {
       setLoading(false);
     }

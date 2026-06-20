@@ -26,7 +26,8 @@ export const getTutorPrompt = (
   chapter: string,
   language: string,
   mode: string,
-  supportMethod?: string
+  supportMethod?: string,
+  slideCount?: number
 ) => {
   return `
 CLASS OF STUDENT: Class ${selectedClass}
@@ -38,6 +39,7 @@ MODE: ${mode} ${supportMethod ? `(Learning Support Method: ${supportMethod})` : 
 Provide your response in JSON format. Ensure all text matches the selected language (${language}) where possible (especially translation/meanings for languages, and standard board translations if applicable).
 
 Based on the mode, here are the JSON schemas you must adhere to:
+
 
 ---
 MODE 1: "chat" (Standard Tutor Explanation)
@@ -133,6 +135,25 @@ JSON Schema:
   "topic": "Concept being re-explained",
   "explanation": "Complete, detailed explanation text following the selected method.",
   "checkUnderstandingQuestion": "A simple conceptual check question to ask the student next."
+}
+
+---
+MODE 5: "ppt" (Generate a slide presentation with a limit of ${slideCount || 5} slides)
+You must generate exactly ${slideCount || 5} slides (no more and no less) summarizing the complete chapter selected. Focus heavily on visual-first explanations. The text must be extremely brief (max 2 short bullets, under 20 words total per slide) designed to accompany and explain the concept by referencing the visual diagram or illustration. Let the image do the teaching!
+In addition, for each slide, provide an exam-focused Higher Order Thinking Skills (HOTS) or Competency question with a simple answer, matching the notebook sketchnote style of board exams.
+JSON Schema:
+{
+  "topic": "Chapter title or main topic",
+  "slides": [
+    {
+      "slideNumber": 1, // 1 to ${slideCount || 5}
+      "title": "Slide Title",
+      "explanation": "• Core concept 1 (what is seen in the image)\n• Core concept 2 (key takeaway)",
+      "imageQuery": "A highly descriptive search keyword for a related illustration, cycle, diagram, or historical artwork (e.g., 'cross section of leaf showing chloroplasts', 'Vedic mathematical formulas', 'battle of Waterloo map')",
+      "hotsQuestion": "Higher Order Thinking Skills (HOTS) or Competency question related to this slide's concept",
+      "hotsAnswer": "Answer to the HOTS/Competency question (simple, brief)"
+    }
+  ]
 }
 `;
 };

@@ -274,6 +274,10 @@ export default function ChatPanel({
       });
 
       if (!response.ok) {
+        if (response.status === 429) {
+          const errData = await response.json();
+          throw new Error(errData.message || "QUOTA_EXCEEDED");
+        }
         throw new Error("Tutor API request failed");
       }
 
@@ -325,13 +329,18 @@ export default function ChatPanel({
       setMessages(prev => [...prev, newAssistantMsg]);
       setActiveTabs(prev => ({ ...prev, [assistantMsgId]: "textbook" }));
       incrementStreak();
-    } catch (err) {
+    } catch (err: any) {
       console.error(err);
       const errMsgId = Math.random().toString();
+      const isQuota = err.message === "QUOTA_EXCEEDED" || err.message.includes("quota") || err.message.includes("QUOTA_EXCEEDED");
+      const friendlyMsg = isQuota
+        ? "⚠️ **Daily Free Tier Quota Exceeded!**\n\nYou have exceeded your daily Gemini API free tier limit (20 requests per day for gemini-2.5-flash). Please wait for the daily limit to reset, or configure a different `GEMINI_API_KEY` in your `.env.local` file."
+        : "Oh no! I couldn't connect to my AI server. Please make sure GEMINI_API_KEY is configured in your `.env.local` file and try again.";
+
       setMessages(prev => [...prev, {
         id: errMsgId,
         role: "assistant",
-        content: "Oh no! I couldn't connect to my AI server. Please make sure GEMINI_API_KEY is configured in your `.env.local` file and try again.",
+        content: friendlyMsg,
         timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
       }]);
     } finally {

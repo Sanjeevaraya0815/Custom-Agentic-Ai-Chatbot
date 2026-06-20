@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Comic+Neue:wght@400;700&family=Patrick+Hand&display=swap');
 @import "tailwindcss";
 
 @layer base {
@@ -148,4 +149,40 @@
 .animate-pulse-glow {
   animation: pulseGlow 2.5s infinite ease-in-out;
 }
+
+/* Notebook Sketchnote Styling System */
+
+.font-handwritten {
+  font-family: 'Kalam', 'Patrick Hand', 'Comic Sans MS', cursive;
+}
+
+.font-comic {
+  font-family: 'Comic Neue', sans-serif;
+}
+
+.notebook-paper {
+  background-color: #fdfdf6; /* Cream color */
+  background-image: linear-gradient(rgba(14, 165, 233, 0.12) 1px, transparent 1px);
+  background-size: 100% 32px;
+  line-height: 32px;
+  position: relative;
+  box-shadow: inset 0 0 35px rgba(0,0,0,0.03);
+}
+
+.notebook-margin {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 3.5rem;
+  width: 2px;
+  border-left: 1px solid rgba(239, 68, 68, 0.45);
+  border-right: 1px solid rgba(239, 68, 68, 0.45);
+  z-index: 10;
+}
+
+.notebook-spiral {
+  background: radial-gradient(circle, #71717a 30%, transparent 35%);
+  background-size: 20px 20px;
+}
+
 

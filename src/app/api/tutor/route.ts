@@ -32,6 +32,7 @@ export async function POST(req: Request) {
       language,
       mode,
       supportMethod,
+      slideCount,
       history = []
     } = body;
 
@@ -49,7 +50,8 @@ export async function POST(req: Request) {
       chapter || "General Topic",
       language,
       mode,
-      supportMethod
+      supportMethod,
+      slideCount ? parseInt(slideCount, 10) : undefined
     );
 
     // Format chat history for Gemini API
@@ -142,9 +144,29 @@ ${question || "Please explain this topic or generate material as instructed."}
 
   } catch (error: any) {
     console.error("CRITICAL ERROR in /api/tutor route:", error);
+    
+    // Detect quota or rate limit failures from Gemini
+    const isQuotaError = error.status === 429 || 
+                         (error.message && (
+                           error.message.includes("429") || 
+                           error.message.toLowerCase().includes("quota") || 
+                           error.message.toLowerCase().includes("rate limit")
+                         ));
+
+    if (isQuotaError) {
+      return NextResponse.json(
+        { 
+          error: "QUOTA_EXCEEDED",
+          message: "You have exceeded your daily Gemini API free tier request quota (20 requests per day for gemini-2.5-flash). Please wait for your daily limit to reset, or configure a different GEMINI_API_KEY in your .env.local file."
+        },
+        { status: 429 }
+      );
+    }
+
     return NextResponse.json(
       { error: error.message || "An unexpected error occurred" },
       { status: 500 }
     );
   }
 }
+
