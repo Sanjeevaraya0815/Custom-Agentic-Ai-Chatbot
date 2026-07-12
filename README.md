@@ -9,7 +9,7 @@ For a comprehensive breakdown of this project, including detailed explanations o
 
 👉 **[Read the complete guide here (guide.md)](./guide.md)**
 
----
+--- 
 
 ## 🚀 Quick Start Instructions
 
